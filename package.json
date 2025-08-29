@@ -1,0 +1,19 @@
+
+{
+  "name": "imposter-spiel",
+  "version": "1.0.0",
+  "description": "A social deduction game where players describe a secret word to find the imposter who has a slightly different word. Built with React and Gemini.",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && echo '/* /index.html 200' > dist/_redirects && esbuild index.tsx --bundle --outfile=dist/bundle.js --jsx=automatic && cp index.html dist/"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "esbuild": "^0.23.0",
+    "@netlify/functions": "^2.7.0"
+  }
+}
